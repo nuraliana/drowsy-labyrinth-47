@@ -1,8 +1,8 @@
 # Star Dune Observatory
 
-[![make.fun bounty](https://make.fun/bounty/best-maze-game-20261212-1200/badge.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![make.fun rank](https://make.fun/bounty/best-maze-game-20261212-1200/rank.svg?repo=nuraliana/drowsy-labyrinth-47)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![make.fun reward](https://make.fun/bounty/best-maze-game-20261212-1200/reward.svg?repo=nuraliana/drowsy-labyrinth-47)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun rank](https://make.fun/badge/best-maze-game-20261212-1200/nuraliana/drowsy-labyrinth-47/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard)
+[![make.fun reward](https://make.fun/badge/best-maze-game-20261212-1200/nuraliana/drowsy-labyrinth-47/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 A seeded maze game about charting a buried desert observatory. Eight levels of
 growing grids, brass keys sealing the Dawn Gate, dune wardens that hunt by the
